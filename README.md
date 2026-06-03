@@ -1,10 +1,10 @@
 ### Hi there 👋
 
-⚡ I'm am a blockchain engineer mainly focusing on ZKP
+⚡ I am a blockchain engineer focused primarily on ZKP.
 
-🔧 The programming languages I often use are Go, Rust, Solidity
+🔧 My main programming languages are Go, Rust, and Solidity.
 
-👾 I'm one of the contributors to [gnark](https://github.com/ConsenSys/gnark), [jupiter](https://github.com/douyu/jupiter), [lotus](https://github.com/filecoin-project/lotus), etc
+👾 I’m also a contributor to projects such as [gnark](https://github.com/ConsenSys/gnark), [jupiter](https://github.com/douyu/jupiter), and [lotus](https://github.com/filecoin-project/lotus).
 
 
 <a href="/">
