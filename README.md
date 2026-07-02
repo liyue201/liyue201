@@ -1,10 +1,14 @@
 ### Hi there 👋
 
-⚡ I am a blockchain engineer focused primarily on ZKP.
+⚡ Backend Developer with years of blockchain development experience, passionate about AI research
 
-🔧 My main programming languages are Go, Rust and Solidity.
+🔧 Tech Stack: Go, Rust, Solidity
 
-👾 I’m also a contributor to projects such as [gnark](https://github.com/ConsenSys/gnark), [jupiter](https://github.com/douyu/jupiter), and [lotus](https://github.com/filecoin-project/lotus).
+👾 Open-source contributor to [gnark](https://github.com/ConsenSys/gnark), [jupiter](https://github.com/douyu/jupiter) and [gostl](https://github.com/liyue201/gostl).
+
+
+> [!TIP]
+> 目前正在找工作，如有合适岗位请邮件。 地点：珠三角或远程
 
 
 <a href="/">
