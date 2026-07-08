@@ -4,7 +4,7 @@
 
 🔧 Tech Stack: Go, Rust, Solidity
 
-👾 Open-source contributor to [gnark](https://github.com/ConsenSys/gnark), [jupiter](https://github.com/douyu/jupiter), [gostl](https://github.com/liyue201/gostl) and [tian-niu](https://github.com/liyue201/tian-niu).
+👾 Open-source contributor to [gnark](https://github.com/ConsenSys/gnark), [jupiter](https://github.com/douyu/jupiter), [gostl](https://github.com/liyue201/gostl) and [tianniu](https://github.com/tianniu-ai/tianniu).
 
 
 > [!TIP]
